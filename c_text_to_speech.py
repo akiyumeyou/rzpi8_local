@@ -11,7 +11,7 @@ os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "/Users/satouakiko/Desktop/PY/rzp
 client = texttospeech.TextToSpeechClient()
 
 # ElevenLabsのAPIキーを直接指定
-ELEVENLABS_API_KEY = 'sk_83a724eba4e327d3aa828920bf57839a5b0cc3f93f5c9718'
+ELEVENLABS_API_KEY = 'sk_83'
 
 # PyAudio の初期化
 p = pyaudio.PyAudio()
