@@ -55,7 +55,7 @@ os.environ['SDL_AUDIODRIVER'] = 'coreaudio'
 nod_responses = ["hoo_c.mp3", "naruhodo_c.mp3", "hee_c.mp3"]
 
 # ElevenLabs APIキーの設定
-ELEVENLABS_API_KEY = 'sk_83a724eba4e327d3aa828920bf57839a5b0cc3f93f5c9718'  # ここにAPIキーを入力
+ELEVENLABS_API_KEY = 'sk_8'  # ここにAPIキーを入力
 FEMALE_VOICE_ID = 'FeaM2xaHKiX1yiaPxvwe'  # ここに女性の声のIDを入力
 
 phrases = [
