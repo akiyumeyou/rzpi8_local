@@ -2,7 +2,7 @@ import os
 import requests
 
 # ElevenLabs APIキーの設定
-ELEVENLABS_API_KEY = 'sk_83a724eba4e327d3aa828920bf57839a5b0cc3f93f5c9718'  # ここにAPIキーを入力
+ELEVENLABS_API_KEY = 's'  # ここにAPIキーを入力
 VOICE_ID = 'FeaM2xaHKiX1yiaPxvwe'  # ここに女性の声のIDを入力
 
 phrases = [
